@@ -1,0 +1,41 @@
+id,email,query,response,intent,confidence,created_at
+1,sara.johnson@xyz.com,Is my book live yet?,"Your book, Whispers of the Cosmos, will be live on June 1, 2025. We're looking forward to making it available to readers.",book_status,95,2026-06-03 13:02:31.955+00
+2,kashishkhangarot203@gmail.com,me,I couldn't find an account with that email. Please check your email or contact us at support@bookleafpub.in.,not_found,0,2026-06-03 13:03:39.341+00
+3,sara.johnson@xyz.com,how am i,"Hello, Sara! It's great to catch up with you. Everything okay, or is there something specific on your mind?",general,95,2026-06-03 16:44:00.792+00
+4,sara.johnson@xyz.com,What add-ons do I have?,You have opted for the Bestseller Package and PR Campaign as your add-on services. Is there anything else we can help you with?,add_ons,100,2026-06-03 16:44:06.966+00
+5,sara.johnson@xyz.com,can i talk to human,"Hi Sara, I'm happy to assist you with any questions or concerns you have about your book, Whispers of the Cosmos. If you'd like to speak with someone directly, please feel free to reply to this message or reach out to your BookLeaf support team via email at support@bookleaf.com",general,95,2026-06-03 16:47:03.168+00
+6,sara.johnson@xyz.com,broo you suck,"Sorry to hear that. Can you tell me how I can improve? Is there something specific you'd like to know about your book or our services?
+
+⚠️ This has been flagged for human review (confidence: 25%). Our team will follow up shortly.",general,25,2026-06-03 16:47:14.679+00
+7,sara.johnson@xyz.com,yo,Hi there! How can I help you today?,general,0,
+8,sara.johnson@xyz.com,how you doin,"I'm doin' well, thank you for askin'! I'm here to help with any questions you have about your book, 'Whispers of the Cosmos'. How can I assist you today?",general,100,
+9,sara.johnson@xyz.com,Can I get a refund?,"According to our refund policy, you can request a no-questions-asked, unconditional refund within 14 days of registration if you've not yet completed the challenge. Since you've already submitted your book, your registration date is before we received our copy of 'Whispers of the Cosmos'. Please review the refund policy details in our knowledge base if you have further questions.",refund,92,
+10,sara.johnson@xyz.com,but do i own you a refund,"Based on our refund policy, you are eligible for a refund within 14 days of registration. Since we can't see your registration date, please check our records or contact us directly to confirm.",refund,100,
+11,sara.johnson@xyz.com,i am angry,"Sorry to hear you're feeling frustrated. If you'd like to discuss a specific issue with your book or author services, I'm here to listen and help. Can you tell me more about what's on your mind?",general,100,
+12,sara.johnson@xyz.com,you a chatbot not a therapist,I'm here to help with any questions you have about your book or our publishing services. What's on your mind?,general,100,
+13,sara.johnson@xyz.com,i am thinking to go goa,I had trouble processing that. Please try again or contact support@bookleafpub.in.,general,50,
+15,sara.johnson@xyz.com,Is my book live yet?,"Yes, your book 'Whispers of the Cosmos' is scheduled to be live on June 1, 2025, according to our records.",book_live_date,95,2026-06-04 07:50:59.624307+00
+16,sara.johnson@xyz.com,Hii,Hello! How can I assist you with your book 'Whispers of the Cosmos' today?,general,100,2026-06-04 08:21:30.153366+00
+17,sara.johnson@xyz.com,After,I had trouble processing that. Please try again or contact support@bookleafpub.in.,general,50,2026-06-04 08:22:45.334522+00
+18,sara.johnson@xyz.com,Hiii,Hi Sara! How can I help you with 'Whispers of the Cosmos' or any other query today?,general,100,2026-06-04 08:26:53.224085+00
+19,sara.johnson@xyz.com,Hii,Hi Sara! I'm here to help with your BookLeaf account and book 'Whispers of the Cosmos'. How can I assist you today?,general,100,2026-06-04 08:29:30.492981+00
+20,sara.johnson@xyz.com,Hii,"Hi Sara, I'm here to help with any queries or concerns you may have about your book 'Whispers of the Cosmos'. Please feel free to ask about its status, royalty information, ISBN, or any other topic.",general,60,2026-06-04 08:35:06.147789+00
+21,sara.johnson@xyz.com,Is my book live yet,"Yes, your book 'Whispers of the Cosmos' is live and available to readers worldwide, since its live date is 2025-06-01.",book_status,100,2026-06-04 08:35:44.207739+00
+22,sara.johnson@xyz.com,You suck,I'm here to help you with any questions or concerns you have about your book 'Whispers of the Cosmos'. Can you please be more specific about how I can assist you?,general,60,2026-06-04 08:35:53.758197+00
+23,sara.johnson@xyz.com,Can I get a refund,"According to our refund policy, you can request a refund within 14 days of registration. However, since you're already past that 14-day window, we won't be able to process a refund for you.",refund,100,2026-06-04 08:36:10.61473+00
+24,vikram.nair@yahoo.com,is my book live,"Your book 'Shadows of the Deccan' will go live on August 1, 2026.",book_status,100,2026-06-04 09:19:44.274777+00
+25,vikram.nair@yahoo.com,can i get the isbn,Your book's ISBN is 978-93-XXXX-005-0.,isbn,100,2026-06-04 09:19:51.87835+00
+26,vikram.nair@yahoo.com,thank you,"You're welcome, Vikram. Is there anything else I can help you with regarding 'Shadows of the Deccan'?",general,100,2026-06-04 09:19:59.746734+00
+27,vikram.nair@yahoo.com,Is my book live yet?,"Your book 'Shadows of the Deccan' is scheduled to go live on August 1, 2026. You can check our system after this date to confirm its live status.",book_status,95,2026-06-04 09:44:11.606081+00
+28,vikram.nair@yahoo.com,Where will my book be available?,"Your book will be available across multiple platforms, including all 13 Amazon marketplaces and Flipkart in India, as well as Barnes & Noble and 30,000+ bookstores and libraries worldwide through Ingram Distribution. It will also be available on the BookLeaf Publishing Store for eBook purchase.",distribution,90,2026-06-04 09:44:16.84198+00
+29,vikram.nair@yahoo.com,you sure,"I'm happy to help. You asked, 'you sure', but it's not clear what you're referring to. Could you please clarify your question or concern?",general,100,2026-06-04 09:44:22.454659+00
+30,vikram.nair@yahoo.com,is my book live yerr,"No, your book 'Shadows of the Deccan' is not live yet, but it's scheduled to release on August 1, 2026.",book_status,100,2026-06-04 09:45:07.07946+00
+31,vikram.nair@yahoo.com,restart,Welcome to BookLeaf. How can I assist you today?,general,100,2026-06-04 09:45:18.007922+00
+32,vikram.nair@yahoo.com,kashishkhangarot290@gmail.com,I had trouble processing that. Please try again or contact support@bookleafpub.in.,general,50,2026-06-04 09:45:33.169796+00
+33,vikram.nair@yahoo.com,is my book good,"We're glad you're proud of your work! At BookLeaf, we're here to support you throughout the publishing process. Our expert guidance and services will help you reach your target audience. Would you like to know more about our bestseller package and PR campaign add-ons?",general,60,2026-06-04 09:50:47.942571+00
+34,vikram.nair@yahoo.com,can you get me my isbn,Your ISBN is 978-93-XXXX-005-0,isbn,100,2026-06-04 09:50:52.670293+00
+35,sara.johnson@xyz.com,hi,Hello Sara! How can BookLeaf assist you today with your book 'Whispers of the Cosmos'?,general,95,2026-06-04 10:02:24.594303+00
+36,sara.johnson@xyz.com,is my book live,"According to our knowledge base and your author data, your book 'Whispers of the Cosmos' is expected to go live on 2025-06-01, as per your final submission date of 2025-03-10.",publishing_timeline,100,2026-06-04 10:02:31.444013+00
+37,sara.johnson@xyz.com,you suck,I had trouble processing that. Please try again or contact support@bookleafpub.in.,general,50,2026-06-04 10:03:41.509134+00
+38,vikram.nair@yahoo.com,vikram.nair@gmail.com,"Hello, I'm here to help with any questions or concerns you have. Can you please confirm your email address and I'll do my best to assist you?",general,85,2026-06-04 10:14:23.285848+00
+39,vikram.nair@yahoo.com,vikram.nair@yahoo.com,"Hello Vikram, how can I assist you today?",general,99,2026-06-04 10:14:45.060323+00

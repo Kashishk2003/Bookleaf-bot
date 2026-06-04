@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+supabase
+groq
+sentence-transformers
+langchain-text-splitters
+langchain-community
+pdfplumber
+flask-cors
+python-multipart
+tf-keras

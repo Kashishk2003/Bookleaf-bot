@@ -1,0 +1,12 @@
+id,email,name,book_title,final_submission_date,book_live_date,royalty_status,isbn,add_on_services,author_copy_status
+2,sara.johnson@xyz.com,Sara Johnson,Whispers of the Cosmos,2025-03-10,2025-06-01,Pending — Q3 2026 cycle (Aug 15),978-93-XXXX-001-2,"Bestseller Package, PR Campaign",Dispatched — Estimated delivery Jun 12 2026
+3,rahul.sharma@gmail.com,Rahul Sharma,The Silicon Mind,2025-04-20,2025-07-15,Not yet started — book releases Jul 15 2026,978-93-XXXX-002-9,Award Submission,Not yet dispatched — ships after book goes live
+4,priya.mehta@outlook.com,Priya Mehta,Fractured Horizons,2025-01-05,2025-04-01,Paid — Rs.4320 credited on May 2 2026,978-93-XXXX-003-6,"Bestseller Package, Award Submission, PR Campaign",Delivered — Mar 28 2026
+5,ananya.krishna@gmail.com,Ananya Krishna,The Last Petal,2025-02-14,2025-05-10,Paid — Rs.2870 credited on May 2 2026,978-93-XXXX-004-3,PR Campaign,Delivered — May 5 2026
+6,vikram.nair@yahoo.com,Vikram Nair,Shadows of the Deccan,2025-05-01,2025-08-01,Not yet started — book releases Aug 1 2026,978-93-XXXX-005-0,"Bestseller Package, PR Campaign",Not yet dispatched — ships after book goes live
+7,meera.iyer@hotmail.com,Meera Iyer,A Thousand Quiet Mornings,2024-11-20,2025-02-15,Paid — Rs.6150 credited on Feb 14 2026,978-93-XXXX-006-7,"Bestseller Package, Award Submission",Delivered — Feb 10 2026
+8,arjun.kapoor@gmail.com,Arjun Kapoor,Code and Karma,2025-03-25,2025-06-20,Pending — Q3 2026 cycle (Aug 15),978-93-XXXX-007-4,Award Submission,Dispatched — Estimated delivery Jun 25 2026
+9,divya.menon@outlook.com,Divya Menon,The Monsoon Letters,2025-04-10,2025-07-05,Not yet started — book releases Jul 5 2026,978-93-XXXX-008-1,PR Campaign,Not yet dispatched — ships after book goes live
+10,rohan.desai@gmail.com,Rohan Desai,Echoes of Varanasi,2024-12-01,2025-03-01,Paid — Rs.3490 credited on May 2 2026,978-93-XXXX-009-8,"Bestseller Package, PR Campaign, Award Submission",Delivered — Mar 1 2026
+11,kavya.reddy@xyz.com,Kavya Reddy,Between Two Rivers,2025-05-15,2025-08-20,Not yet started — book releases Aug 20 2026,978-93-XXXX-010-4,Bestseller Package,Not yet dispatched — ships after book goes live
+12,kashishkhangarot203@gmail.com,Kashish Khangarot,"My life, my rulezz",2025-03-01,2025-04-15,Pending - Next payout cycle,978-93-XXXXX-XX-X,"Bestseller Breakthrough Package, PR Campaign",
